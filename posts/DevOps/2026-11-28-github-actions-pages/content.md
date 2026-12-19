@@ -1,3 +1,6 @@
+- 실습 저장소 [yoosung5480/github_actions_test](https://github.com/yoosung5480/github_actions_test)
+- 참고 자료 [GitHub Actions 모음](https://github.com/marketplace/actions/)
+
 깃허브 정적 웹페이지를 깃허브 Actions로 배포하고 그 템플릿을 남기고자 한다.
 
 `github_actions_test`의 `main` 브랜치에 push할 때마다 `test_web`을 빌드해서 GitHub Pages에 올려 봤다.

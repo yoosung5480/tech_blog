@@ -1,3 +1,5 @@
+- 실습 저장소 [yoosung5480/github_actions_ssh_test](https://github.com/yoosung5480/github_actions_ssh_test)
+
 깃허브 액션으로 원격 SSH 서버에 접속해서 배시 스크립트를 실행하는 템플릿을 만들었다. 이번에는 `whoami`를 실행해 봤다.
 
 ## SSH 접속 정보
