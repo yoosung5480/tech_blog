@@ -1,0 +1,8 @@
+title: GitHub Actions로 GitHub Pages에 배포하기
+description: main 브랜치에 push할 때마다 test_web을 빌드해서 GitHub Pages에 올려 봤다.
+tags:
+  - GitHub Actions
+  - GitHub Pages
+  - Vite
+  - React
+  - CI/CD

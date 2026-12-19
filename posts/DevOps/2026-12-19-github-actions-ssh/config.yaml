@@ -1,0 +1,6 @@
+title: GitHub Actions로 원격 서버에 SSH 접속하기
+description: push하면 원격 서버에 SSH로 접속해서 whoami를 실행하도록 설정했다.
+tags:
+  - GitHub Actions
+  - SSH
+  - CI/CD

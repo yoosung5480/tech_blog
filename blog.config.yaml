@@ -1,0 +1,33 @@
+site:
+  title: "Yoosung's Dev Blog"
+  description: "개발과 공부의 기록"
+  language: ko
+  url: "https://yoosung5480.github.io/tech_blog/"
+
+author:
+  name: 정유성
+  role: AI Engineer
+  bio: >-
+    성장하는 주니어 AI Engineer 
+  email: yoosung0714@gmail.com
+  portfolio: "https://yoosung5480.github.io/portfolio/"
+  github: "https://github.com/yoosung5480"
+
+posts:
+  perPage: 10
+  sortBy: date
+  sortOrder: desc
+
+navigation:
+  previousNext: category
+
+sidebar:
+  categories: true
+  archives: true
+  tags: true
+
+rendering:
+  math: true
+  mermaid: true
+  toc: true
+  codeCopy: true
